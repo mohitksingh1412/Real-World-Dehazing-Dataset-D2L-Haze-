@@ -1,0 +1,3 @@
+this is new file 
+with some contents
+placed in 3 lines
